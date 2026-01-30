@@ -11,12 +11,7 @@
 
 ## 🚧 Projects in Progress
 
-| Project | Description | Tech |
-|--------|-------------|------|
-| Sudoku Solver 🧩 | Solves classic Sudoku using backtracking and displays solution visually | Python |
-| Pathfinding Visualizer 📍 | Finds shortest paths with Dijkstra & A* (optional GUI) | Python, Tkinter |
-| Mini Puzzles Set 💡 | Set of algorithmic puzzles solved in Python | Python |
-| NLP Bot 🤖 | Simple chatbot using OpenAI API with Streamlit interface | Python, API |
+In progress... 
 
 
 
