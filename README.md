@@ -20,7 +20,7 @@ A gamified Hebrew app that teaches seniors to recognize phishing and phone scams
 A browser-based dashboard for tracking assets, simulating growth and rebalancing a portfolio, with live market data and Hebrew/English support. It keeps all data on the device.
 `JavaScript` `Chart.js` `Jest`
 
-### [Sudoku Solver](https://github.com/Raz1999/Raz1999/tree/main/sudoku-solver)
+### [Sudoku Solver](https://github.com/Raz1999/sudoku-solver)
 A recursive backtracking solver with input validation and unit tests.
 `Python`
 
